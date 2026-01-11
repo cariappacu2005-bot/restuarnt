@@ -1,0 +1,132 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>FOODIEZ | Restaurant & Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>FOODIEZ</h1>
+    <nav>
+        <a href="#menu">Menu</a>
+        <a href="#reservation">Reservation</a>
+        <a href="#events">Events</a>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<div style="
+    width:100%;
+    height:350px;
+    background:url('images/heroo.jpg') no-repeat center center;
+    background-size:cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+">
+    <div style="
+        background:rgba(0,0,0,0.6);
+        padding:25px;
+        color:white;
+        text-align:center;
+        border-radius:8px;
+    ">
+        <h1>Delicious Food, Perfect Ambience</h1>
+        <p>Fine Dining • Events • Celebrations</p>
+    </div>
+</div>
+
+
+<!-- MENU SECTION -->
+<section id="menu">
+    <h2>Our Menu</h2>
+
+    <h3>Starters</h3>
+    <div class="products">
+        <div class="card">
+            <img src="images/starter.jpg">
+            <h4>Paneer Tikka</h4>
+            <p>₹249</p>
+        </div>
+        <div class="card">
+            <img src="images/chicken65.jpg">
+            <h4>Chicken 65</h4>
+            <p>₹299</p>
+        </div>
+    </div>
+
+    <h3>Main Course</h3>
+    <div class="products">
+        <div class="card">
+            <img src="images/biryani.jpg">
+            <h4>Chicken Biryani</h4>
+            <p>₹349</p>
+        </div>
+        <div class="card">
+            <img src="images/pizza.jpg">
+            <h4>Italian Pizza</h4>
+            <p>₹399</p>
+        </div>
+    </div>
+
+    <h3>Desserts</h3>
+    <div class="products">
+        <div class="card">
+            <img src="images/dessert.jpg">
+            <h4>Chocolate Brownie</h4>
+            <p>₹199</p>
+        </div>
+    </div>
+
+    <h3>Drinks</h3>
+    <div class="products">
+        <div class="card">
+            <img src="images/drink.jpg">
+            <h4>Fresh Lime Soda</h4>
+            <p>₹99</p>
+        </div>
+    </div>
+</section>
+
+<!-- RESERVATION -->
+<section id="reservation">
+    <h2>Table Reservation</h2>
+
+    <form onsubmit="reserveTable(); return false;">
+        <input type="text" placeholder="Name" required>
+        <input type="number" placeholder="Guests" required>
+        <input type="date" required>
+        <input type="time" required>
+        <button type="submit">Reserve Table</button>
+    </form>
+</section>
+
+<!-- EVENTS -->
+<section id="events">
+    <h2>Upcoming Events</h2>
+
+    <div class="products">
+        <div class="card">
+            <img src="images/event.jpg">
+            <h4>Live Music Night</h4>
+            <p>Every Friday | 7 PM</p>
+        </div>
+
+        <div class="card">
+            <img src="images/buffet.jpg">
+            <h4>Family Buffet</h4>
+            <p>Sunday Special</p>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 FOODIEZ Restaurant | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
